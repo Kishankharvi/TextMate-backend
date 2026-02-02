@@ -6,7 +6,7 @@ pipeline {
         stage('Checkout Source') {
             steps {
                 git branch: 'main',
-                    url: 'https://github.com/DarshanHegdeP/Code-Editor-Backend.git'
+                    url: 'https://github.com/Kishankharvi/TextMate-frontend.git'
             }
         }
 
